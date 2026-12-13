@@ -1,0 +1,766 @@
+{
+  "source": "https://ecommerce.bostonscientific.com/en_US/USD",
+  "scraped_at": "2026-12-10T17:36:38Z",
+  "total_products": 3,
+  "total_variants": 4,
+  "products": [
+    {
+      "base_product_code": "1468-01",
+      "base_product_name": "STINGRAY LP Coronary CTO Re-Entry System",
+      "brand": "STINGRAY™",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/stingray-lp-coronary-cto-re-entry-system/p/H749M3012A0",
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+        },
+        {
+          "name": "Categories",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+        },
+        {
+          "name": "Interventional cardiology",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/c/IC"
+        },
+        {
+          "name": "Chronic total occlusions",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/c/IC_17"
+        },
+        {
+          "name": "Chronic total occlusions",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/c/IC_17_01"
+        },
+        {
+          "name": "Stingray lp coronary cto re-entry system",
+          "url": null
+        }
+      ],
+      "variant_count": 1,
+      "hidden_variant_codes": [],
+      "dead_pages": [],
+      "images": [
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-1.jpg?context=bWFzdGVyfHJvb3R8NjYwMzF8aW1hZ2UvanBlZ3xhRGRoTDJnMk9DODRPVFk0TmpZd05UZ3lORE13THpFME1EQlhlREUwTURCSVgwZzNORGxOTXpBeE1rRXdYekV1YW5Cbnw2M2UxZmU0NWE4OTc0YzlkYjJkMDRjYTZkNTk5NzkzZjM1NjE0M2Q1NjgwYWVkNWM4ZDM3YTVmMGQ3OTY5ZDY4",
+          "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-1.jpg",
+          "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-2.jpg?context=bWFzdGVyfHJvb3R8MzUzMzJ8aW1hZ2UvanBlZ3xhREF6TDJoak1TODRPVFk0TmpVNU1EQTVOVFkyTHpFME1EQlhlREUwTURCSVgwZzNORGxOTXpBeE1rRXdYekl1YW5CbnwzMDZiZTRlMTcxNGUxZDVmMThlY2ZjNGRkNTc2ODFiOTMxZGEwODNiMjZiNTY3MmI0ZGIzNjkzYTlkYmI4YjAy",
+          "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-2.jpg",
+          "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-3.jpg?context=bWFzdGVyfHJvb3R8MTgzMjYxfGltYWdlL2pwZWd8YUdZNUwyaGtNQzg0T1RZNE5qTXpNekU1TkRVMEx6RTBNREJYZURFME1EQklYMGczTkRsTk16QXhNa0V3WHpNdWFuQm58MmVjYmUxZjBjNTdjZmNiMjFkMmU1YTQyZWJlNWJiOWY0NjAyMTNhZjA5MDdlNTRlMTUzNzA5MDEwNzJlYjlmNA",
+          "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-3.jpg",
+          "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+        }
+      ],
+      "indications_safety_warnings": [
+        {
+          "link_url": "https://www.bostonscientific.com/en-US/products/cto-systems/stingray-cto-balloon-catheter-and-guidewire/stingray-lp-indications-satefy-and-warnings.html",
+          "resolved_url": "https://www.bostonscientific.com/en-US/products/cto-systems/stingray-cto-balloon-catheter-and-guidewire/stingray-lp-indications-satefy-and-warnings.html",
+          "type": "web_page",
+          "http_status": 200,
+          "title": "STINGRAY™ LP Catheter Indications, Safety, and Warnings - Boston Scientific",
+          "text": "Indications, Safety, and Warnings\nSTINGRAY LP Catheter\nIndications, Safety, and Warnings\nReturn to Product Page\nCAUTION:\nFederal law (USA) restricts this device to sale by or on the order of a physician. Rx only. Prior to use, please see the complete “Directions for Use” for more information on Indications, Contraindications, Warnings, Precautions, Adverse Events, and Operator’s Instructions.\nINTENDED USE\nThe Stingray LP Catheter is indicated for directing, steering, controlling, and supporting a guidewire in order to access discrete regions of the coronary and peripheral vasculature.\nWhen used as part of the system consisting of the CrossBoss Catheter, Stingray LP Catheter, and Stingray Guidewire, the Stingray LP Catheter is indicated for use to facilitate the intraluminal placement of conventional guidewires beyond stenotic coronary lesions (including chronic total occlusions [CTOs]) prior to PTCA or stent intervention.\nCONTRAINDICATIONS\nNot intended for use in the cerebral vasculature.\nUnprotected left main coronary artery.\nCoronary artery spasm in the absence of a significant stenosis.\nWARNINGS\nOnly physicians thoroughly trained in interventional procedures should use the Stingray LP Catheter.\nTo reduce the potential for vessel damage, the inflated balloon should only be used in vessels that are ≥2.5 mm in diameter as measured proximal and distal to the inflation site.\nBalloon pressure should not exceed the rated burst pressure. Use of a pressure monitoring device is recommended to prevent over pressurization.\nUse only the recommended balloon inflation medium.\nDo not advance or retract the Stingray LP Catheter unless the balloon is fully deflated under vacuum.\nPay special attention when directing a guidewire out a side port. Never push, withdraw or torque components that meet resistance. Device kinking/breaking or vessel damage may occur. Fluoroscopy should always be used to aid device manipulation.\nUsed devices may pose a biohazard risk and must be handled and disposed of properly.\nPRECAUTIONS\nIn coronary applications, the Stingray LP Catheter should only be used in hospitals where emergency coronary bypass surgery can be immediately performed in the event of a potentially injurious or life threatening complication.\nBefore insertion of the catheter, administer appropriate anticoagulant and vasodilator therapy.\nThe Stingray LP Catheter should be handled with care. Prior to use and during the procedure, inspect the packaging and catheter for bends, kinks, or other damage. Discontinue use if the catheter becomes damaged.\nDo not expose to organic solvents.\nAlways use wire support for advancement, manipulations, and withdrawal of the Stingray LP Catheter.\nThe Stingray LP Catheter should only be manipulated under fluoroscopic observation.\nADVERSE EVENTS\nPotential adverse events include, but are not limited to, the following:\nAcute myocardial infarction\nArtery spasm\nCardiac tamponade\nDeath\nDrug reactions, allergic reaction to contrast media\nEmbolism\nHemorrhage or hematoma\nInfection\nProlonged procedure or the need for additional intervention\nRadiation injury\nRecurrence of angina\nStroke/neurological deficit\nVessel trauma\nTop\nAll trademarks are the property of their respective owners.\nCAUTION: The law restricts these devices to sale by or on the order of a physician.\nBoston Scientific is dedicated to transforming lives through innovative medical solutions that improve the health of patients around the world.\nProfessionals\nMedical Specialties\nReimbursement\nEDUCARE – Medical Education and Training Courses\nInvestigator Sponsored Research\nPatients\nPatients and Caregivers - Support and Resources\nAll Treatments and Conditions\nDevice Support\nProducts\nProducts\nCustomer Support and Services\nImageReady™ - MRI Information\nProduct Security\nAbout\nAbout Us\nCorporate Responsibility\nMedical Technology Careers\nCompliance & Ethics\nCompliance and Ethics\nPolicy and Advocacy\nLabor and Human Rights\nPrivacy\nPrivacy Policy\nConsumer Health Data Privacy Policy\nLimit the use of my sensitive personal information\nDo not sell or share my personal information\n91114967 AB.3\n©2026 Boston Scientific Corporation or its affiliates. All rights reserved.\nTerms of Use\nCopyright Notice\nSite Map",
+          "link_text": "Indications, Safety, and Warnings"
+        }
+      ],
+      "variants": [
+        {
+          "product_number": "H749M3012A0",
+          "gtin": "08714729837541",
+          "page_status": "ok",
+          "page_product_number": "H749M3012A0",
+          "page_gtin": "08714729837541",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/stingray-lp-coronary-cto-re-entry-system/p/H749M3012A0",
+          "rendered_url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/stingray-lp-coronary-cto-re-entry-system/p/H749M3012A0",
+          "in_dropdown": true,
+          "brand": "STINGRAY™",
+          "name": "Guidewire - 185cm",
+          "sub_type": "STINGRAY LP Coronary CTO Re-Entry System",
+          "breadcrumbs": [
+            {
+              "name": "Home",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+            },
+            {
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+            },
+            {
+              "name": "Interventional cardiology",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/c/IC"
+            },
+            {
+              "name": "Chronic total occlusions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/c/IC_17"
+            },
+            {
+              "name": "Chronic total occlusions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/c/IC_17_01"
+            },
+            {
+              "name": "Stingray lp coronary cto re-entry system",
+              "url": null
+            }
+          ],
+          "categories": [
+            {
+              "code": "BSC_01",
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/c/BSC_01"
+            },
+            {
+              "code": "IC",
+              "name": "Interventional Cardiology",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/c/IC"
+            },
+            {
+              "code": "IC_17",
+              "name": "Chronic Total Occlusions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/c/IC_17"
+            },
+            {
+              "code": "IC_17_01",
+              "name": "Chronic Total Occlusions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/interventional-cardiology/chronic-total-occlusions/chronic-total-occlusions/c/IC_17_01"
+            }
+          ],
+          "description_text": "The Stingray Catheter is indicated for directing, steering, controlling, and supporting a guidewire in order to access discrete regions of the coronary and peripheral vasculature.\nWhen used as part of the System consisting of the CrossBoss™ Catheter, Stingray Catheter and Stingray Guidewire, the Stingray Catheter is indicated for use to facilitate the intraluminal placement of conventional guidewires beyond stenotic coronary lesions (including chronic total occlusions [CTOs]) prior to PTCA or stent intervention.\nIndications, Safety, and Warnings",
+          "description_html": "<p>The Stingray Catheter is indicated for directing, steering, controlling, and supporting a guidewire in order to access discrete regions of the coronary and peripheral vasculature.</p><br/><p>When used as part of the System consisting of the CrossBoss&trade; Catheter, Stingray Catheter and Stingray Guidewire, the Stingray Catheter is indicated for use to facilitate the intraluminal placement of conventional guidewires beyond stenotic coronary lesions (including chronic total occlusions [CTOs]) prior to PTCA or stent intervention.</p><hr /><div><span style=\"font-size:14px\"><a href=\"https://www.bostonscientific.com/en-US/products/cto-systems/stingray-cto-balloon-catheter-and-guidewire/stingray-lp-indications-satefy-and-warnings.html\">Indications, Safety, and Warnings</a></span></div>",
+          "description_links": [
+            {
+              "text": "Indications, Safety, and Warnings",
+              "url": "https://www.bostonscientific.com/en-US/products/cto-systems/stingray-cto-balloon-catheter-and-guidewire/stingray-lp-indications-satefy-and-warnings.html"
+            }
+          ],
+          "variant_attributes": [
+            {
+              "name": "Package Quantity",
+              "value": "1"
+            },
+            {
+              "name": "Sterile",
+              "value": "false"
+            }
+          ],
+          "package_quantity": "1",
+          "package_type": "Each",
+          "technical_description": [],
+          "product_details_tabs": [
+            {
+              "tab": "Product details",
+              "text": "*Training required prior to placing initial order.",
+              "rows": [],
+              "html": "<div class=\"technical_description\"><div>*Training required prior to placing initial order.</div></div>"
+            }
+          ],
+          "technical_specs_api": {},
+          "images": [
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-1.jpg?context=bWFzdGVyfHJvb3R8NjYwMzF8aW1hZ2UvanBlZ3xhRGRoTDJnMk9DODRPVFk0TmpZd05UZ3lORE13THpFME1EQlhlREUwTURCSVgwZzNORGxOTXpBeE1rRXdYekV1YW5Cbnw2M2UxZmU0NWE4OTc0YzlkYjJkMDRjYTZkNTk5NzkzZjM1NjE0M2Q1NjgwYWVkNWM4ZDM3YTVmMGQ3OTY5ZDY4",
+              "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-1.jpg",
+              "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-2.jpg?context=bWFzdGVyfHJvb3R8MzUzMzJ8aW1hZ2UvanBlZ3xhREF6TDJoak1TODRPVFk0TmpVNU1EQTVOVFkyTHpFME1EQlhlREUwTURCSVgwZzNORGxOTXpBeE1rRXdYekl1YW5CbnwzMDZiZTRlMTcxNGUxZDVmMThlY2ZjNGRkNTc2ODFiOTMxZGEwODNiMjZiNTY3MmI0ZGIzNjkzYTlkYmI4YjAy",
+              "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-2.jpg",
+              "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-H749M3012A0-3.jpg?context=bWFzdGVyfHJvb3R8MTgzMjYxfGltYWdlL2pwZWd8YUdZNUwyaGtNQzg0T1RZNE5qTXpNekU1TkRVMEx6RTBNREJYZURFME1EQklYMGczTkRsTk16QXhNa0V3WHpNdWFuQm58MmVjYmUxZjBjNTdjZmNiMjFkMmU1YTQyZWJlNWJiOWY0NjAyMTNhZjA5MDdlNTRlMTUzNzA5MDEwNzJlYjlmNA",
+              "local_path": "images/1468-01/1400Wx1400H-H749M3012A0-3.jpg",
+              "alt": "STINGRAY LP Coronary CTO Re-Entry System"
+            }
+          ],
+          "related_products": [],
+          "disclaimer": "Caution: U.S. Federal law restricts this device to sale by or on the order of a physician.\n\nAll images are the property of Boston Scientific.\n\nAll trademarks are the property of their respective owners.",
+          "approved_reference": "IC-1963704-AA"
+        }
+      ],
+      "scraped_at": "2026-12-10T13:08:22Z"
+    },
+    {
+      "base_product_code": "D412",
+      "base_product_name": "PERCIVA Implantable Cardioverter Defibrillators (ICD)",
+      "brand": "PERCIVA™",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/perciva-implantable-cardioverter-defibrillators-icd-/p/60D412-104",
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+        },
+        {
+          "name": "Categories",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+        },
+        {
+          "name": "Cardiology",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/c/CD"
+        },
+        {
+          "name": "Cardiac rhythm management and diagnostics",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/c/CD_CRM"
+        },
+        {
+          "name": "Cardiac rhythm management",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/c/CD_CRM_01"
+        },
+        {
+          "name": "Implantable cardioverter defibrillators",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/c/CD_CRM_01_01"
+        },
+        {
+          "name": "Perciva™ icd vr - d412",
+          "url": null
+        }
+      ],
+      "variant_count": 1,
+      "hidden_variant_codes": [],
+      "dead_pages": [],
+      "images": [
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-11.jpg?context=bWFzdGVyfHJvb3R8OTc1Nzl8aW1hZ2UvanBlZ3xhR1prTDJnNE5DODVNalUxTlRBME1EVXlNalUwTHpFME1EQlhlREUwTURCSVh6WXdSRFF4TWkweE1EUmZNVEV1YW5CbnxjYmQyNTU3YmY5MDE4N2I4ZjJjNmExNTUwNTBmNDUzYzAzYzZlYzJiMTcwYzAwODk4ZTVkZWUyZGI1YmY4Y2I1",
+          "local_path": "images/D412/1400Wx1400H-60D412-104-11.jpg",
+          "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-22.jpg?context=bWFzdGVyfHJvb3R8MTM1OTA2fGltYWdlL2pwZWd8YUdOaUwyZzRaUzg1TWpVMU5UQTBNekUwTXprNEx6RTBNREJYZURFME1EQklYell3UkRReE1pMHhNRFJmTWpJdWFuQm58ZjExN2JjZmI2NDE2M2M5ZGUyN2EzOTdjNTA5YzZmNDY2MGY1MzE0NDhlNGIyNzViODI3NWQyYjg4ZTI3YjQ2Ng",
+          "local_path": "images/D412/1400Wx1400H-60D412-104-22.jpg",
+          "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-33.jpg?context=bWFzdGVyfHJvb3R8MjM3MDkxfGltYWdlL2pwZWd8YURjNUwyZzRaaTg1TWpVMU5UQTBNemM1T1RNMEx6RTBNREJYZURFME1EQklYell3UkRReE1pMHhNRFJmTXpNdWFuQm58ZDgzOWUwMmI3ZDMzMDZhZWUyODM1NDE5ZmFkNTZkYzRiZGY5NWExZTljM2VkMDE5NTM3MjMyZGU0NWY4NzUzYQ",
+          "local_path": "images/D412/1400Wx1400H-60D412-104-33.jpg",
+          "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+        }
+      ],
+      "indications_safety_warnings": [
+        {
+          "link_url": "https://www.bostonscientific.com/en-US/products/defibrillators/brief-summaries-for-resonate-perciva-vigilant-and-momentum-devices.html",
+          "resolved_url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/defibrillators/resonate-implantable-cardiac-defibrillator-icd/fp90000268/indications-safety-warnings.html",
+          "type": "web_page",
+          "http_status": 200,
+          "title": "RESONATE™ Implantable Cardiac Defibrillator (ICD) Indications, Safety, and Warnings - Boston Scientific",
+          "text": "CAUTION: Federal law (USA) restricts this device to sale by or on the order of a physician. Rx only. Prior to use, please see the complete “Instructions for Use/MRI Technical Guide” for more information on Indications, Contraindications, Warnings, Precautions, Adverse Events, and Operator’s Instructions.\nINDICATIONS AND USAGE\nBoston Scientific implantable cardioverter defibrillators (ICDs) are intended to provide ventricular antitachycardia pacing (ATP) and ventricular defibrillation for automated treatment of life-threatening ventricular arrhythmias.\nCONTRAINDICATIONS\nUse of these Boston Scientific pulse generators are contraindicated for the following: patients whose ventricular tachyarrhythmias may have reversible cause, such as: digitalis intoxication, electrolyte imbalance, hypoxia, sepsis; or patients whose ventricular tachyarrhythmias have a transient cause, such as: acute myocardial infarction (MI), electrocution, drowning; or patients who have a unipolar pacemaker.\nWARNINGS\nRead this manual thoroughly before implantation to avoid damage to the pulse generator and/or lead. For single patient use only. Do not reuse, reprocess, or resterilize. Always have external defibrillation equipment available during implant and electrophysiologic testing. Ensure that an external defibrillator and medical personnel skilled in CPR are present during post-implant device testing should the patient require external rescue. Do not use this pulse generator with another pulse generator. Program the pulse generator Tachy Mode(s) to Off during implant, explant, or postmortem procedures to avoid inadvertent high voltage shocks. Do not kink, twist, or braid the lead with other leads as doing so could cause lead insulation abrasion damage or conductor damage. For leads that require the use of a Connector Tool, use caution handling the lead terminal when the Connector Tool is not present on the lead. Do not directly contact the lead terminal with any surgical instruments or electrical connections such as PSA (alligator) clips, ECG connections, forceps, hemostats, and clamps. Do not contact any other portion of the DF4–LLHH or DF4–LLHO lead terminal, other than the terminal pin, even when the lead cap is in place. Do not use atrial tracking modes in patients with chronic refractory atrial tachyarrhythmias. Tracking of atrial arrhythmias could result in ventricular tachyarrhythmias. Advise patients to seek medical guidance before entering environments that could adversely affect the operation of the active implantable medical device, including areas protected by a warning notice that prevents entry by patients who have a pulse generator. RESONATE HF, RESONATE, PERCIVA HF, PERCIVA, and VIGILANT devices with a DF4 right ventricular lead connection are considered MR Conditional. For these devices, unless all of the MRI Conditions of Use are met, MRI scanning of the patient does not meet MR Conditional requirements for the implanted system, and significant harm to or death of the patient and/or damage to the implanted system may result. All other devices covered by this manual are not MR conditional. Do not expose patients with non-MR conditional devices to MRI scanning. For potential adverse events applicable when the Conditions of Use are met or not met, refer to the MRI Technical Guide. Do not subject a patient with an implanted pulse generator and/or lead to diathermy. If desired, ensure that Patient Triggered Monitor is enabled prior to sending the patient home. Once the Patient Triggered Monitor feature has been triggered by the magnet and an EGM has been stored, or after 60 days have elapsed from the day that Store EGM was enabled, the patient should not apply the magnet.\nPRECAUTIONS\nFor specific information on precautions, refer to the following sections of the product labeling: clinical considerations, sterilization and storage, implantation, device programming, environmental and medical therapy hazards, hospital and medical environments, home and occupational environments, follow up testing, explant and disposal, supplemental precautionary information.\nPOTENTIAL ADVERSE EVENTS\nBased on the literature and on pulse generator and/or lead implant experience, the following alphabetical list includes the possible adverse evets associated with the included devices: Air embolism; Allergic reaction; Bleeding; Bradycardia; Cardiac tamponade; Chronic nerve damage; Component failure; Conductor coil fracture; Death; Elevated thresholds; Erosion; Excessive fibrotic tissue growth; Extracardiac stimulation (muscle/nerve stimulation); Failure to convert an induced arrhythmia; Fluid accumulation; Foreign body rejection phenomena; Formation of hematomas or seromas; Heart block; Heart failure following chronic RV apical pacing; Inability to defibrillate or pace; Inappropriate therapy (e.g., shocks and antitachycardia pacing (ATP) where applicable, pacing; Incisional pain; Incomplete lead connection with pulse generator; Infection including endocarditis; Insulating myocardium during defibrillation with internal or external paddles; Lead dislodgement; Lead fracture; Lead insulation breakage or abrasion; Lead perforation; Lead tip deformation and/or breakage; Local tissue reaction; Loss of capture; Myocardial infarction (MI); Myocardial necrosis; Myocardial trauma (e.g., tissue damage, valve damage); Myopotential sensing; Oversensing/undersensing; Pacemaker-mediated tachycardia (PMT); Pericardial rub, effusion; Pneumothorax; Pulse generator migration; Shunting current during defibrillation with internal or external paddles; Syncope; Tachyarrhythmias, which include acceleration of arrhythmias and early, recurrent atrial fibrillation; Thrombosis/thromboemboli; Valve damage; Vasovagal response; Venous occlusion; Venous trauma (e.g., perforation, dissection, erosion); Worsening heart failure.\nFor a list of potential adverse events associated with MRI scanning, refer to the MRI Technical Guide\nPatients may develop psychological intolerance to a pulse generator system and may experience the following: Dependency; Depression; Fear of premature battery depletion; Fear of a device malfunction.\nRefer to the product labeling for specific indications, contraindications, warnings/precautions and adverse events. Rx only.\n92436178 (Rev B)",
+          "link_text": "Indications, Safety, and Warnings"
+        }
+      ],
+      "variants": [
+        {
+          "product_number": "60D412-104",
+          "gtin": "00802526587924",
+          "page_status": "ok",
+          "page_product_number": "60D412-104",
+          "page_gtin": "00802526587924",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/perciva-implantable-cardioverter-defibrillators-icd-/p/60D412-104",
+          "rendered_url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/perciva-implantable-cardioverter-defibrillators-icd-/p/60D412-104",
+          "in_dropdown": true,
+          "brand": "PERCIVA™",
+          "name": "PERCIVA™ ICD VR - D412",
+          "sub_type": "PERCIVA Implantable Cardioverter Defibrillators (ICD)",
+          "breadcrumbs": [
+            {
+              "name": "Home",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+            },
+            {
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+            },
+            {
+              "name": "Cardiology",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/c/CD"
+            },
+            {
+              "name": "Cardiac rhythm management and diagnostics",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/c/CD_CRM"
+            },
+            {
+              "name": "Cardiac rhythm management",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/c/CD_CRM_01"
+            },
+            {
+              "name": "Implantable cardioverter defibrillators",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/c/CD_CRM_01_01"
+            },
+            {
+              "name": "Perciva™ icd vr - d412",
+              "url": null
+            }
+          ],
+          "categories": [
+            {
+              "code": "BSC_01",
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/c/BSC_01"
+            },
+            {
+              "code": "CD",
+              "name": "Cardiology",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/c/CD"
+            },
+            {
+              "code": "CD_CRM",
+              "name": "Cardiac Rhythm Management and Diagnostics",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/c/CD_CRM"
+            },
+            {
+              "code": "CD_CRM_01",
+              "name": "Cardiac Rhythm Management",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/c/CD_CRM_01"
+            },
+            {
+              "code": "CD_CRM_01_01",
+              "name": "Implantable Cardioverter Defibrillators",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/c/CD_CRM_01_01"
+            }
+          ],
+          "description_text": "Boston Scientific implantable cardioverter defibrillators (ICDs) are intended to provide ventricular antitachycardia pacing (ATP) and ventricular defibrillation for automated treatment of life-threatening ventricular arrhythmias.\nIndications, Safety, and Warnings",
+          "description_html": "Boston Scientific implantable cardioverter defibrillators (ICDs) are intended to provide ventricular antitachycardia pacing (ATP) and ventricular defibrillation for automated treatment of life-threatening ventricular arrhythmias.<hr /><p><a href=\"https://www.bostonscientific.com/en-US/products/defibrillators/brief-summaries-for-resonate-perciva-vigilant-and-momentum-devices.html\">Indications, Safety, and Warnings</a></p>",
+          "description_links": [
+            {
+              "text": "Indications, Safety, and Warnings",
+              "url": "https://www.bostonscientific.com/en-US/products/defibrillators/brief-summaries-for-resonate-perciva-vigilant-and-momentum-devices.html"
+            }
+          ],
+          "variant_attributes": [
+            {
+              "name": "Connector Type",
+              "value": "RV: DF4"
+            },
+            {
+              "name": "Sterile",
+              "value": "true"
+            },
+            {
+              "name": "Volume(CC)",
+              "value": "26.5"
+            },
+            {
+              "name": "Product Type Description",
+              "value": "VR"
+            },
+            {
+              "name": "Package Quantity",
+              "value": "1"
+            },
+            {
+              "name": "Mass (g)",
+              "value": "60"
+            }
+          ],
+          "package_quantity": "1",
+          "package_type": "Each",
+          "technical_description": [
+            {
+              "name": "Size",
+              "value": "52.3mm x 67.1mm x 9.9mm"
+            },
+            {
+              "name": "Product Type Description",
+              "value": "VR"
+            },
+            {
+              "name": "Volume(CC)",
+              "value": "26.5"
+            },
+            {
+              "name": "Connector Type",
+              "value": "RV: DF4"
+            },
+            {
+              "name": "Mass (g)",
+              "value": "60"
+            }
+          ],
+          "product_details_tabs": [
+            {
+              "tab": "Technical description",
+              "text": "Size 52.3mm x 67.1mm x 9.9mm\nProduct Type Description VR\nVolume(CC) 26.5\nConnector Type RV: DF4\nMass (g) 60",
+              "rows": [
+                [
+                  "Size",
+                  "52.3mm x 67.1mm x 9.9mm"
+                ],
+                [
+                  "Product Type Description",
+                  "VR"
+                ],
+                [
+                  "Volume(CC)",
+                  "26.5"
+                ],
+                [
+                  "Connector Type",
+                  "RV: DF4"
+                ],
+                [
+                  "Mass (g)",
+                  "60"
+                ]
+              ],
+              "html": "<table class=\"technical_description table-container\"><tbody><tr><td>Size</td><td>52.3mm x 67.1mm x 9.9mm</td></tr><tr><td>Product Type Description</td><td>VR</td></tr><tr><td>Volume(CC)</td><td>26.5</td></tr><tr><td>Connector Type</td><td>RV: DF4</td></tr></tbody></table><table class=\"cardiology-technical-description table-container\"><tbody><tr><td>Mass (g)</td><td>60</td></tr></tbody></table>"
+            }
+          ],
+          "technical_specs_api": {
+            "connectorType": "RV: DF4",
+            "mktSize": "52.3mm x 67.1mm x 9.9mm",
+            "productTypeDescription": "VR",
+            "volumeCC": "26.5",
+            "mktMassG": "60"
+          },
+          "images": [
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-11.jpg?context=bWFzdGVyfHJvb3R8OTc1Nzl8aW1hZ2UvanBlZ3xhR1prTDJnNE5DODVNalUxTlRBME1EVXlNalUwTHpFME1EQlhlREUwTURCSVh6WXdSRFF4TWkweE1EUmZNVEV1YW5CbnxjYmQyNTU3YmY5MDE4N2I4ZjJjNmExNTUwNTBmNDUzYzAzYzZlYzJiMTcwYzAwODk4ZTVkZWUyZGI1YmY4Y2I1",
+              "local_path": "images/D412/1400Wx1400H-60D412-104-11.jpg",
+              "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-22.jpg?context=bWFzdGVyfHJvb3R8MTM1OTA2fGltYWdlL2pwZWd8YUdOaUwyZzRaUzg1TWpVMU5UQTBNekUwTXprNEx6RTBNREJYZURFME1EQklYell3UkRReE1pMHhNRFJmTWpJdWFuQm58ZjExN2JjZmI2NDE2M2M5ZGUyN2EzOTdjNTA5YzZmNDY2MGY1MzE0NDhlNGIyNzViODI3NWQyYjg4ZTI3YjQ2Ng",
+              "local_path": "images/D412/1400Wx1400H-60D412-104-22.jpg",
+              "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-60D412-104-33.jpg?context=bWFzdGVyfHJvb3R8MjM3MDkxfGltYWdlL2pwZWd8YURjNUwyZzRaaTg1TWpVMU5UQTBNemM1T1RNMEx6RTBNREJYZURFME1EQklYell3UkRReE1pMHhNRFJmTXpNdWFuQm58ZDgzOWUwMmI3ZDMzMDZhZWUyODM1NDE5ZmFkNTZkYzRiZGY5NWExZTljM2VkMDE5NTM3MjMyZGU0NWY4NzUzYQ",
+              "local_path": "images/D412/1400Wx1400H-60D412-104-33.jpg",
+              "alt": "PERCIVA Implantable Cardioverter Defibrillators (ICD)"
+            }
+          ],
+          "related_products": [
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "626290-116",
+              "name": "Communicator 6290",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/latitude-nxt-remote-patient-management/latitude-communicator/p/626290-116"
+            },
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "647840-100",
+              "name": "INGEVITY™+ Pacing Lead - 45cm",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/conduction-system-pacing-csp-/conduction-system-pacing-leads/ingevity-pacing-lead/p/647840-100"
+            },
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "640675-100",
+              "name": "RELIANCE 4-FRONT Dual-Coil Active - 59cm",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/pacing-and-defibrillation-leads/reliance-4-front-dual-coil-active/p/640675-100"
+            },
+            {
+              "section": "Alternative products",
+              "type": "SIMILAR",
+              "product_number": "60D520-104",
+              "name": "RESONATE™ HF ICD VR - D520",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/cardiology/cardiac-rhythm-management-and-diagnostics/cardiac-rhythm-management/implantable-cardioverter-defibrillators/resonate-implantable-cardioverter-defibrillators-icd-/p/60D520-104"
+            }
+          ],
+          "disclaimer": "Caution: U.S. Federal law restricts this device to sale by or on the order of a physician.\n\nAll images are the property of Boston Scientific.\n\nAll trademarks are the property of their respective owners.",
+          "approved_reference": "CRM-2356902-AA"
+        }
+      ],
+      "scraped_at": "2026-12-09T17:26:30Z"
+    },
+    {
+      "base_product_code": "0010-50",
+      "base_product_name": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter",
+      "brand": "CEDAR™",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-catheter/p/ERA-C30-US",
+      "breadcrumbs": [
+        {
+          "name": "Home",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+        },
+        {
+          "name": "Categories",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+        },
+        {
+          "name": "Peripheral interventions",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/c/PI"
+        },
+        {
+          "name": "Chronic venous insufficiency",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/c/PI_05"
+        },
+        {
+          "name": "Vein rf ablation",
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/c/PI_05_02"
+        },
+        {
+          "name": "Cedar™ endovenous radiofrequency ablation (rfa) catheter",
+          "url": null
+        }
+      ],
+      "variant_count": 2,
+      "hidden_variant_codes": [],
+      "dead_pages": [],
+      "images": [
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-1.jpg?context=bWFzdGVyfHJvb3R8NTg0MTJ8aW1hZ2UvanBlZ3xhRGs1TDJnNVpDODVNVGc1TXpBNU5ERTFORFUwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHhMbXB3Wnd8MmEwZGZhNWEyMmJjMmMxZDZmZGU1MDEzZDNjMTRiODFkOGU3NTBkYTZkM2M4ZTIxNjViNzU5MDBjYjY0YjIzZg",
+          "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-1.jpg",
+          "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-2.jpg?context=bWFzdGVyfHJvb3R8NDU0Nzl8aW1hZ2UvanBlZ3xhR0psTDJoa09DODVNVGc1T1RZME5UYzRPRFEyTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHlMbXB3Wnd8OWQ0ZWU4MzMxZTU3ZDQzMjM2OWQyNmVkZmViYmRiMDdjMzg2MGNhMTVlMzQzMDc3YzI4NGUxMDFmYmE5MDM3NQ",
+          "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-2.jpg",
+          "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+        },
+        {
+          "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-3.jpg?context=bWFzdGVyfHJvb3R8NTk3NTB8aW1hZ2UvanBlZ3xhR1EyTDJoa1ppODVNVGc1T0RZMk9UWXlPVGMwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHpMbXB3Wnd8MDBjN2VmZjNhNTYwZTM0Y2UzNzc4YTc4ZGQ2ZGZkMWFkNWUxODAyMjEwMTU3MzY5NjYyMTljNjg5MGRiYWU3MQ",
+          "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-3.jpg",
+          "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+        }
+      ],
+      "indications_safety_warnings": [
+        {
+          "link_url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab",
+          "resolved_url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab",
+          "type": "broken_link",
+          "http_status": 404,
+          "link_text": "Indications, Safety, and Warnings"
+        }
+      ],
+      "variants": [
+        {
+          "product_number": "ERA-C30-US",
+          "gtin": null,
+          "page_status": "ok",
+          "page_product_number": "ERA-C30-US",
+          "page_gtin": null,
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-catheter/p/ERA-C30-US",
+          "rendered_url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-catheter/p/ERA-C30-US",
+          "in_dropdown": true,
+          "brand": "CEDAR™",
+          "name": "CEDAR™ Radiofrequency Ablation (RFA) Catheter, 30cm",
+          "sub_type": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter",
+          "breadcrumbs": [
+            {
+              "name": "Home",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+            },
+            {
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+            },
+            {
+              "name": "Peripheral interventions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/c/PI"
+            },
+            {
+              "name": "Chronic venous insufficiency",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/c/PI_05"
+            },
+            {
+              "name": "Vein rf ablation",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/c/PI_05_02"
+            },
+            {
+              "name": "Cedar™ endovenous radiofrequency ablation (rfa) catheter",
+              "url": null
+            }
+          ],
+          "categories": [
+            {
+              "code": "BSC_01",
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/c/BSC_01"
+            },
+            {
+              "code": "PI",
+              "name": "Peripheral Interventions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/c/PI"
+            },
+            {
+              "code": "PI_05",
+              "name": "Chronic Venous Insufficiency",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/c/PI_05"
+            },
+            {
+              "code": "PI_05_02",
+              "name": "Vein RF Ablation",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/c/PI_05_02"
+            }
+          ],
+          "description_text": "Cedar Endovenous Radiofrequency Catheters are intended for endovascular coagulation of blood vessels in patients with superficial vein reflux.\nIndications, Safety, and Warnings",
+          "description_html": "<p>Cedar Endovenous Radiofrequency Catheters are intended for endovascular coagulation of blood vessels in patients with superficial vein reflux.</p>\n<hr />\n<p><a href=\"https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab\"><span style=\"font-size:14px\">Indications, Safety, and Warnings</span></a></p>",
+          "description_links": [
+            {
+              "text": "Indications, Safety, and Warnings",
+              "url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab"
+            }
+          ],
+          "variant_attributes": [],
+          "package_quantity": "",
+          "package_type": "",
+          "technical_description": [],
+          "product_details_tabs": [],
+          "technical_specs_api": {},
+          "images": [
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-1.jpg?context=bWFzdGVyfHJvb3R8NTg0MTJ8aW1hZ2UvanBlZ3xhRGs1TDJnNVpDODVNVGc1TXpBNU5ERTFORFUwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHhMbXB3Wnd8MmEwZGZhNWEyMmJjMmMxZDZmZGU1MDEzZDNjMTRiODFkOGU3NTBkYTZkM2M4ZTIxNjViNzU5MDBjYjY0YjIzZg",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-1.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-2.jpg?context=bWFzdGVyfHJvb3R8NDU0Nzl8aW1hZ2UvanBlZ3xhR0psTDJoa09DODVNVGc1T1RZME5UYzRPRFEyTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHlMbXB3Wnd8OWQ0ZWU4MzMxZTU3ZDQzMjM2OWQyNmVkZmViYmRiMDdjMzg2MGNhMTVlMzQzMDc3YzI4NGUxMDFmYmE5MDM3NQ",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-2.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-3.jpg?context=bWFzdGVyfHJvb3R8NTk3NTB8aW1hZ2UvanBlZ3xhR1EyTDJoa1ppODVNVGc1T0RZMk9UWXlPVGMwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHpMbXB3Wnd8MDBjN2VmZjNhNTYwZTM0Y2UzNzc4YTc4ZGQ2ZGZkMWFkNWUxODAyMjEwMTU3MzY5NjYyMTljNjg5MGRiYWU3MQ",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-3.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            }
+          ],
+          "related_products": [
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "ERA-G5-US",
+              "name": "CEDAR™ Radiofrequency Ablation (RFA) Generator",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-generator/p/ERA-G5-US"
+            },
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "FP00019",
+              "name": "Varithena™ Polidocanol Injectable Foam 1% (18 mL)",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/varithena-/varithena-microfoam-chemical-ablation/p/FP00019"
+            }
+          ],
+          "disclaimer": "Caution: U.S. Federal law restricts this device to sale by or on the order of a physician.\n\nAll images are the property of Boston Scientific.\n\nAll trademarks are the property of their respective owners.",
+          "approved_reference": "PI-1953207-AA"
+        },
+        {
+          "product_number": "ERA-C70-US",
+          "gtin": null,
+          "page_status": "ok",
+          "page_product_number": "ERA-C70-US",
+          "page_gtin": null,
+          "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-catheter/p/ERA-C70-US",
+          "rendered_url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-catheter/p/ERA-C70-US",
+          "in_dropdown": true,
+          "brand": "CEDAR™",
+          "name": "CEDAR™ Radiofrequency Ablation (RFA) Catheter, 70cm",
+          "sub_type": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter",
+          "breadcrumbs": [
+            {
+              "name": "Home",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/"
+            },
+            {
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/see-all-categories"
+            },
+            {
+              "name": "Peripheral interventions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/c/PI"
+            },
+            {
+              "name": "Chronic venous insufficiency",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/c/PI_05"
+            },
+            {
+              "name": "Vein rf ablation",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/c/PI_05_02"
+            },
+            {
+              "name": "Cedar™ endovenous radiofrequency ablation (rfa) catheter",
+              "url": null
+            }
+          ],
+          "categories": [
+            {
+              "code": "BSC_01",
+              "name": "Categories",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/c/BSC_01"
+            },
+            {
+              "code": "PI",
+              "name": "Peripheral Interventions",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/c/PI"
+            },
+            {
+              "code": "PI_05",
+              "name": "Chronic Venous Insufficiency",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/c/PI_05"
+            },
+            {
+              "code": "PI_05_02",
+              "name": "Vein RF Ablation",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/c/PI_05_02"
+            }
+          ],
+          "description_text": "Cedar Endovenous Radiofrequency Catheters are intended for endovascular coagulation of blood vessels in patients with superficial vein reflux.\nIndications, Safety, and Warnings",
+          "description_html": "<p>Cedar Endovenous Radiofrequency Catheters are intended for endovascular coagulation of blood vessels in patients with superficial vein reflux.</p>\n<hr />\n<p><a href=\"https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab\"><span style=\"font-size:14px\">Indications, Safety, and Warnings</span></a></p>\n<p>&nbsp;</p>",
+          "description_links": [
+            {
+              "text": "Indications, Safety, and Warnings",
+              "url": "https://www.bostonscientific.com/us/en/healthcare-professionals/products/product-child/vein-ablation/cedar-radiofrequency-ablation-system/fp90000143/cedar-indications-safety-warnings.html#cedar-endovenous-radiofrequency-catheters-tab"
+            }
+          ],
+          "variant_attributes": [],
+          "package_quantity": "",
+          "package_type": "",
+          "technical_description": [],
+          "product_details_tabs": [],
+          "technical_specs_api": {},
+          "images": [
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-1.jpg?context=bWFzdGVyfHJvb3R8NTg0MTJ8aW1hZ2UvanBlZ3xhRGs1TDJnNVpDODVNVGc1TXpBNU5ERTFORFUwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHhMbXB3Wnd8MmEwZGZhNWEyMmJjMmMxZDZmZGU1MDEzZDNjMTRiODFkOGU3NTBkYTZkM2M4ZTIxNjViNzU5MDBjYjY0YjIzZg",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-1.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-2.jpg?context=bWFzdGVyfHJvb3R8NDU0Nzl8aW1hZ2UvanBlZ3xhR0psTDJoa09DODVNVGc1T1RZME5UYzRPRFEyTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHlMbXB3Wnd8OWQ0ZWU4MzMxZTU3ZDQzMjM2OWQyNmVkZmViYmRiMDdjMzg2MGNhMTVlMzQzMDc3YzI4NGUxMDFmYmE5MDM3NQ",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-2.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            },
+            {
+              "url": "https://api-p1-ecommerce.bostonscientific.com/medias/1400Wx1400H-Cedar-RFA-Catheter-3.jpg?context=bWFzdGVyfHJvb3R8NTk3NTB8aW1hZ2UvanBlZ3xhR1EyTDJoa1ppODVNVGc1T0RZMk9UWXlPVGMwTHpFME1EQlhlREUwTURCSVgwTmxaR0Z5SzFKR1FTdERZWFJvWlhSbGNsOHpMbXB3Wnd8MDBjN2VmZjNhNTYwZTM0Y2UzNzc4YTc4ZGQ2ZGZkMWFkNWUxODAyMjEwMTU3MzY5NjYyMTljNjg5MGRiYWU3MQ",
+              "local_path": "images/0010-50/1400Wx1400H-Cedar-RFA-Catheter-3.jpg",
+              "alt": "CEDAR™ Endovenous Radiofrequency Ablation (RFA) Catheter"
+            }
+          ],
+          "related_products": [
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "ERA-G5-US",
+              "name": "CEDAR™ Radiofrequency Ablation (RFA) Generator",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/vein-rf-ablation/cedar-endovenous-radiofrequency-ablation-rfa-generator/p/ERA-G5-US"
+            },
+            {
+              "section": "Frequently bought together",
+              "type": "UPSELLING",
+              "product_number": "FP00019",
+              "name": "Varithena™ Polidocanol Injectable Foam 1% (18 mL)",
+              "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/chronic-venous-insufficiency/varithena-/varithena-microfoam-chemical-ablation/p/FP00019"
+            }
+          ],
+          "disclaimer": "Caution: U.S. Federal law restricts this device to sale by or on the order of a physician.\n\nAll images are the property of Boston Scientific.\n\nAll trademarks are the property of their respective owners.",
+          "approved_reference": "PI-1953207-AA"
+        }
+      ],
+      "scraped_at": "2026-12-10T15:38:58Z"
+    }
+  ],
+  "dead_pages": [
+    {
+      "product_number": "0010-0210",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/urology/prostate-health/greenlight-laser-therapy/greenlight-xps-console-us/p/0010-0210"
+    },
+    {
+      "product_number": "105650-024",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/thrombectomy/thrombectomy-system/ultra-system-console-eu/p/105650-024"
+    },
+    {
+      "product_number": "106553-004",
+      "url": "https://ecommerce.bostonscientific.com/en_US/USD/categories/peripheral-interventions/thrombectomy/thrombectomy-system/angiojet-spiroflex-eu-/p/106553-004"
+    }
+  ]
+}
